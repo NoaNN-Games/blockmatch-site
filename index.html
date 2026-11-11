@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Block Match - Cozy Casual Puzzle Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --primary: #6C5CE7;
+      --primary-dark: #5844D8;
+      --accent: #00CEC9;
+      --bg: #F8F9FE;
+      --card-bg: #FFFFFF;
+      --text-main: #2D3436;
+      --text-muted: #636E72;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-card {
+      max-width: 680px;
+      width: 100%;
+      background: var(--card-bg);
+      border-radius: 32px;
+      padding: 56px 40px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(108, 92, 231, 0.08);
+      border: 1px solid var(--border);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 20px 16px;
+      }
+
+      .hero-card {
+        padding: 36px 20px;
+        border-radius: 24px;
+      }
+    }
+
+    .app-icon {
+      width: 110px;
+      height: 110px;
+      border-radius: 24px;
+      box-shadow: 0 12px 28px rgba(108, 92, 231, 0.25);
+      margin-bottom: 24px;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 38px;
+      font-weight: 900;
+      color: #2D3436;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+
+    .tagline {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+
+    .description {
+      font-size: 15px;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto 32px auto;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    @media (max-width: 540px) {
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+
+    .feature-item {
+      background: #F8F9FA;
+      padding: 20px 14px;
+      border-radius: 18px;
+      border: 1px solid #ECEFF1;
+    }
+
+    .feature-icon {
+      font-size: 26px;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .feature-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #2D3436;
+      margin-bottom: 4px;
+    }
+
+    .feature-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .links-section {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border-radius: 16px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(108, 92, 231, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(108, 92, 231, 0.4);
+    }
+
+    .btn-secondary {
+      background: #F1F2F6;
+      color: #2D3436;
+    }
+
+    .btn-secondary:hover {
+      background: #DFE4EA;
+      transform: translateY(-2px);
+    }
+
+    .legal-footer {
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+
+    .legal-footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 8px;
+    }
+
+    .legal-footer a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #A4B0BE;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="hero-card">
+    <img src="app-icon.png" alt="Block Match Icon" class="app-icon" onerror="this.style.display='none'">
+    <h1>Block Match</h1>
+    <div class="tagline">Cozy Minimalist Puzzle Game</div>
+    <p class="description">
+      Relax your mind and challenge your spatial puzzle-solving skills. Fit vibrant geometric blocks into empty slots
+      across 100 uniquely crafted levels with soothing audio and tactile haptics.
+    </p>
+
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+        </div>
+        <div class="feature-title">100 Levels</div>
+        <div class="feature-desc">Carefully calibrated progression from gentle to mastermind.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00CEC9" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+        </div>
+        <div class="feature-title">Cozy Sounds</div>
+        <div class="feature-desc">Delightful acoustic feedback and relaxing background tune.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00B894" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <div class="feature-title">Zero Tracking</div>
+        <div class="feature-desc">No accounts, no surveillance, 100% offline & family safe.</div>
+      </div>
+    </div>
+
+    <div class="links-section">
+      <a href="privacy-policy.html" class="btn btn-primary">Privacy Policy</a>
+      <a href="terms-of-service.html" class="btn btn-secondary">Terms of Service</a>
+    </div>
+
+    <div class="legal-footer">
+      <span>© 2026 Block Match. All rights reserved.</span>
+      <br>
+      <a href="privacy-policy.html">Privacy</a> •
+      <a href="terms-of-service.html">Terms</a> •
+      <a href="mailto:noanngames@gmail.com">Support Contact</a>
+      <div class="contact-note">Developed by NoaNN Games</div>
+    </div>
+  </div>
+</body>
+
+</html>
